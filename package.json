@@ -1,0 +1,8 @@
+{
+  "name": "lantern-3d",
+  "private": true,
+  "version": "1.0.0",
+  "description": "夜市牌摊 3D：单人闯关 + 联机房间码对战（服务器权威）",
+  "scripts": { "start": "node server.js", "test": "node test-online.js" },
+  "engines": { "node": ">=18" }
+}
